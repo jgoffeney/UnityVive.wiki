@@ -1,5 +1,4 @@
-This basic script is attached directly to a Vive Controller object and when the script loads get  
-
+This basic script is attached directly to a Vive Controller object.
 
 ```cs
 
